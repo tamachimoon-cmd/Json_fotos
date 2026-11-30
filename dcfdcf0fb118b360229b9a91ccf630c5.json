@@ -1,0 +1,37 @@
+{
+  "filename": "dcfdcf0fb118b360229b9a91ccf630c5.jpg",
+  "original_filename": "dcfdcf0fb118b360229b9a91ccf630c5.jpg",
+  "suggested_name": "jaqueta-jeans-calvin-klein-pb-rua.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "1DJOrw0L7oF2zYL4uRlTvkjxVTPyATk_F",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-11-30T11:00:06Z",
+  "image_size": "736x918",
+  "description": {
+    "subject": "Young East Asian woman, around early-to-mid 20s, long wavy dark hair that looks damp or wet-styled falling over her shoulders and chest, fair skin, defined eyebrows, eyes closed, full lips with a soft neutral expression",
+    "pose": "Standing and leaning slightly back against a metal railing, right hand raised to her forehead pushing her hair back, left hand tucked into the front pocket of her jeans, head tilted slightly down and to the side, eyes closed",
+    "clothing": {
+      "top": "White sports bra / bralette with a wide elastic band printed with the 'Calvin Klein' logo, worn under an open oversized washed denim trucker jacket with chest flap pockets, metal buttons and a small Calvin Klein label on the chest pocket",
+      "bottom": "Mid-rise washed denim jeans with a visible back-style patch label, black leather belt with a 'CK' engraved metal buckle",
+      "footwear": "Not visible",
+      "accessories": "Black leather belt with CK logo buckle; no visible jewelry"
+    },
+    "setting": "Outdoor city street, urban sidewalk with a metal railing behind her, blurred classical building facades with columns, a dark awning and a hanging banner in the background, a blurred car on the right side",
+    "lighting": "Soft natural daylight, diffused, gentle highlights on face, shoulders and abdomen, smooth soft shadows, no harsh contrast",
+    "composition": "Vertical medium shot from the top of the head to the upper thighs, subject centered and filling most of the frame, eye-level camera, shallow depth of field with a strongly blurred background, small '@Gannphoto' watermark at the lower left",
+    "style": "Black-and-white fashion editorial street photography, denim brand campaign aesthetic, photorealistic, slight film-like softness",
+    "colors": "Monochrome grayscale: bright white bralette and skin highlights, mid-gray washed denim, deep black hair and belt, light gray blurred buildings",
+    "mood": "Relaxed, sensual, confident, effortless cool, dreamy"
+  },
+  "prompt_json": {
+    "subject": "young East Asian woman with fair skin, long wavy wet-look dark hair over her shoulders, defined eyebrows, eyes closed, soft full lips, calm sensual expression",
+    "clothing": "white Calvin Klein logo-band sports bralette, open oversized washed denim trucker jacket with chest flap pockets and metal buttons, mid-rise washed denim jeans, black leather belt with CK metal buckle",
+    "pose": "leaning back against a metal street railing, right hand pushing her hair back from her forehead, left hand in her jeans front pocket, head tilted slightly down, eyes closed",
+    "environment": "city sidewalk with metal railing, blurred classical building facades with columns, dark awning, blurred parked car",
+    "lighting": "soft diffused natural daylight, gentle highlights on skin, smooth soft shadows",
+    "camera": "85mm lens, eye-level, vertical medium shot from head to upper thighs, shallow depth of field, strong background bokeh, sharp focus on face",
+    "style": "black and white fashion editorial street photography, denim brand campaign look, photorealistic, natural skin texture, subtle film grain",
+    "negative_prompt": "color, extra fingers, distorted hands, extra arms, distorted face, open eyes looking at camera, blurry face, cartoon, anime, plastic skin, heavy makeup, harsh flash, watermark, text, logo distortion",
+    "aspect_ratio": "4:5"
+  }
+}
