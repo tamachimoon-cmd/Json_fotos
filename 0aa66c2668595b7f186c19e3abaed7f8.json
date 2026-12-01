@@ -1,0 +1,37 @@
+{
+  "filename": "0aa66c2668595b7f186c19e3abaed7f8.jpg",
+  "original_filename": "0aa66c2668595b7f186c19e3abaed7f8.jpg",
+  "suggested_name": "abraco-almofada-gato-preto-quarto.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "1zjb_xqLdQcVOHfzh8b6yFO4WxCI7f4Hj",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-01T11:01:46Z",
+  "image_size": "683x1024",
+  "description": {
+    "subject": "Young East Asian woman, around early 20s, fair skin, very long straight black hair with soft face-framing strands and a slight side part, dark brown eyes, soft natural makeup with rosy blush and coral-pink lips, small pearl stud earring",
+    "pose": "Sitting cross-legged on a bed, hugging a large round black cat plush pillow against her chest with both arms, head tilted slightly to her left, gentle closed-lip smile, direct gaze into the camera",
+    "clothing": {
+      "top": "Oversized cream-white fluffy sherpa/teddy fleece hoodie with a deep V neckline and drawstrings, sleeves covering part of the hands",
+      "bottom": "Not clearly visible; bare legs crossed in front",
+      "footwear": "None visible (barefoot)",
+      "accessories": "Small pearl stud earrings; large round black plush cat pillow with pink inner ears, round cream outlined eyes, small pink nose and whiskers"
+    },
+    "setting": "Cozy bedroom: bed with pink-and-white gingham duvet, floral pink pillows and a cream chunky knit blanket in the foreground, light wooden headboard, wooden nightstand with a white table lamp, small vase of white flowers, books and a trailing green potted plant, sheer white curtains at a bright window on the left, small framed photos (flowers, city scene) pinned on a white wall",
+    "lighting": "Soft natural daylight from the window on the left, bright and diffused, warm golden tone, gentle highlights on hair and skin, minimal shadows",
+    "composition": "Vertical full-seated shot from above the head to the crossed legs, subject centered, camera at roughly eye level slightly above, background softly in focus, legs cropped at the bottom edge",
+    "style": "Photorealistic soft lifestyle portrait, cozy Korean/Asian 'aesthetic bedroom' look, smooth skin with polished, likely AI-generated finish",
+    "colors": "Cream white, soft pastel pink, black (plush), warm light wood, white walls, touches of green from plants, warm skin tones",
+    "mood": "Cozy, sweet, calm, cute and comforting"
+  },
+  "prompt_json": {
+    "subject": "young East Asian woman with very long straight black hair and soft face-framing strands, fair skin, dark brown eyes, soft natural makeup, rosy cheeks, coral-pink lips, gentle closed-lip smile, small pearl stud earrings, looking at camera",
+    "clothing": "oversized cream-white fluffy sherpa fleece hoodie with deep V neckline and drawstrings, bare legs",
+    "pose": "sitting cross-legged on a bed, hugging a large round black cat plush pillow with pink ears and cream eyes against her chest, head tilted slightly",
+    "environment": "cozy bright bedroom, pink-and-white gingham bedding, floral pink pillows, cream chunky knit blanket, light wood headboard, wooden nightstand with white lamp, white flowers in vase, trailing green plant, sheer white curtains by a window, small framed photos on white wall",
+    "lighting": "soft diffused natural window light from the left, warm golden tones, gentle highlights, minimal shadows",
+    "camera": "50mm lens, eye level slightly above, vertical medium-full shot from head to crossed legs, sharp focus on face and eyes, high resolution",
+    "style": "photorealistic cozy lifestyle portrait, soft pastel aesthetic bedroom, natural skin texture, detailed hair strands and fluffy fabric texture",
+    "negative_prompt": "extra fingers, distorted hands, extra limbs, distorted face, blurry, cartoon, anime, oversaturated, plastic skin, heavy makeup, dark harsh lighting, cluttered background, text, watermark, logo",
+    "aspect_ratio": "2:3"
+  }
+}
