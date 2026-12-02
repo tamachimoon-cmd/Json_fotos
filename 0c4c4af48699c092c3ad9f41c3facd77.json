@@ -1,0 +1,37 @@
+{
+  "filename": "0c4c4af48699c092c3ad9f41c3facd77.jpg",
+  "original_filename": "0c4c4af48699c092c3ad9f41c3facd77.jpg",
+  "suggested_name": "moletom-cinza-cropped-janela.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "1lrJju2Z4c5vt69ExhPNJS2gKt7EcVXzb",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-02T10:58:26Z",
+  "image_size": "736x1104",
+  "description": {
+    "subject": "Young woman with fair skin and shoulder-length, slightly messy light-brown hair with lighter sun-kissed ends and a soft side part, natural minimal makeup, eyes looking down",
+    "pose": "Standing with her back mostly to the camera, body angled slightly to the left, head turned over her right shoulder in profile with eyes lowered and lips slightly parted, both hands resting on her hips with thumbs hooked at the waistband of her briefs",
+    "clothing": {
+      "top": "Oversized heather-gray cropped hoodie with a large hood down and long sleeves, hem ending at the waist",
+      "bottom": "Plain white cotton full-coverage briefs",
+      "footwear": "Not visible (frame ends at upper thighs)",
+      "accessories": "None visible"
+    },
+    "setting": "Bright indoor room next to a large white-framed window with a wide white sill, white painted walls and door frame on the left, blurred bright city view outside the window",
+    "lighting": "Soft natural daylight from the window in front of her, diffused and slightly overexposed background, gentle soft shadows, low contrast",
+    "composition": "Vertical medium shot from head to upper thighs, subject slightly left of center, three-quarter rear view, window occupying the right and background, shallow depth of field",
+    "style": "Photorealistic candid lifestyle / loungewear editorial photography, slightly desaturated film-like tones",
+    "colors": "Heather gray, white, off-white walls, muted cool grays, warm natural skin tones, light-brown hair",
+    "mood": "Calm, relaxed, intimate morning-at-home feeling, quiet and casual"
+  },
+  "prompt_json": {
+    "subject": "young woman with fair skin and shoulder-length messy light-brown hair with sun-kissed ends, natural makeup, head turned over shoulder in profile, eyes looking down",
+    "clothing": "oversized heather-gray cropped hoodie with hood down, plain white cotton briefs",
+    "pose": "standing three-quarter rear view, hands on hips with thumbs at the waistband, looking down over her right shoulder",
+    "environment": "bright minimalist room beside a large white-framed window with wide sill, white walls, softly blurred city view outside",
+    "lighting": "soft diffused natural window daylight, bright airy background, gentle shadows, low contrast",
+    "camera": "50mm lens, eye level, vertical medium shot from head to upper thighs, shallow depth of field, focus on subject",
+    "style": "photorealistic candid loungewear lifestyle editorial, muted slightly desaturated film tones, natural skin texture, soft fabric detail",
+    "negative_prompt": "extra fingers, distorted hands, extra limbs, distorted face, blurry, cartoon, anime, oversaturated, plastic skin, heavy makeup, harsh shadows, cluttered background, nudity, text, watermark, logo",
+    "aspect_ratio": "2:3"
+  }
+}
