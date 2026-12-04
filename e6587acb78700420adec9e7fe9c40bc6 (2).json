@@ -1,0 +1,37 @@
+{
+  "filename": "e6587acb78700420adec9e7fe9c40bc6 (2).jpg",
+  "original_filename": "e6587acb78700420adec9e7fe9c40bc6 (2).jpg",
+  "suggested_name": "golden-hour-beach-road-cropped-cami-jean-shorts.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "1hhcMdthJR2cBy-hqiQ1nDoeKhbSbGbhu",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-04T10:59:28Z",
+  "image_size": "735x1105",
+  "description": {
+    "subject": "Young woman with fair, lightly tanned skin and very long, wavy light-brown hair with golden highlights, hair backlit and glowing at the edges, natural makeup, warm closed-lip smile, looking directly at the camera",
+    "pose": "Standing with her back and side partly to the camera, body turned away to the right, looking back over her right shoulder toward the viewer, head slightly tilted, right arm relaxed down at her side",
+    "clothing": {
+      "top": "White smocked/ribbed cropped cami top with thin spaghetti straps and a lettuce-edge ruffled hem",
+      "bottom": "Light-wash blue denim high-waisted cutoff shorts with frayed hems and a visible back pocket",
+      "footwear": "Not visible (frame ends at upper thighs)",
+      "accessories": "None visible"
+    },
+    "setting": "Outdoor coastal road or promenade at sunset, ocean and shoreline on the left, low green shrubs along the roadside, tall palm trees and blurred buildings on the right, paved road receding into the background",
+    "lighting": "Strong golden-hour backlight from the low sun behind her on the left, warm rim light and lens glow through her hair, soft warm fill on her face, hazy sun flare, long shadows on the road",
+    "composition": "Vertical medium shot from head to upper thighs, subject centered slightly right, over-the-shoulder rear three-quarter view, sun placed upper left behind her, shallow depth of field with strongly blurred background bokeh",
+    "style": "Photorealistic lifestyle / summer travel portrait photography, warm cinematic color grade",
+    "colors": "Golden orange, amber and warm yellow sky, soft white, light denim blue, muted greens, warm skin tones, honey-brown hair",
+    "mood": "Warm, carefree, dreamy summer evening, happy and relaxed"
+  },
+  "prompt_json": {
+    "subject": "young woman with fair lightly tanned skin and very long wavy light-brown hair with golden highlights, natural makeup, warm closed-lip smile, looking back at the camera over her shoulder",
+    "clothing": "white smocked cropped cami top with thin spaghetti straps and ruffled hem, light-wash high-waisted frayed denim cutoff shorts",
+    "pose": "standing rear three-quarter view, body turned away, looking back over her right shoulder, head slightly tilted, arm relaxed at her side",
+    "environment": "coastal seaside road at sunset, ocean shoreline on the left, low green shrubs, tall palm trees and blurred buildings on the right, paved road fading into distance",
+    "lighting": "golden hour backlight, low sun behind subject, glowing rim light through hair, soft lens flare, warm haze, long shadows",
+    "camera": "85mm lens, eye level, vertical medium shot from head to upper thighs, shallow depth of field, creamy bokeh, focus on face",
+    "style": "photorealistic summer lifestyle travel portrait, warm cinematic color grade, natural skin texture, detailed hair strands",
+    "negative_prompt": "extra fingers, distorted hands, extra limbs, distorted face, blurry face, cartoon, anime, oversaturated, plastic skin, heavy makeup, harsh midday light, cluttered background, nudity, text, watermark, logo",
+    "aspect_ratio": "2:3"
+  }
+}
