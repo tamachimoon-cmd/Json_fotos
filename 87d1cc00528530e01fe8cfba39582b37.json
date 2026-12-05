@@ -1,0 +1,37 @@
+{
+  "filename": "87d1cc00528530e01fe8cfba39582b37.jpg",
+  "original_filename": "87d1cc00528530e01fe8cfba39582b37.jpg",
+  "suggested_name": "grunge-crop-tee-baggy-jeans-alley.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "1zCEQ-o4kBausLaBcc_poD0Ley3jCIQdY",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-05T10:37:16Z",
+  "image_size": "736x1104",
+  "description": {
+    "subject": "Young woman, around early 20s, fair skin, long messy layered jet-black hair with wispy bangs and a few strands pinned up on top, dark eye makeup, small dark accents near the eyes, nude-pink lips, wide playful smile",
+    "pose": "Walking toward the camera mid-stride, left foot forward, right arm relaxed at her side with fingers slightly curled, left hand tucked into the front pocket of her jeans, head tilted slightly, smiling and glancing just past the camera",
+    "clothing": {
+      "top": "Black fitted cropped short-sleeve t-shirt with the red text \"WHO'S A GOOD BOY\" printed across the chest, showing her midriff",
+      "bottom": "Very wide-leg baggy light-wash blue denim jeans, low-rise, with large ripped holes at the thighs and knee, faded and distressed, hems pooling over the shoes",
+      "footwear": "Chunky black leather lace-up platform combat boots",
+      "accessories": "Black studded choker necklace, thin silver chain necklace with a small pentagram-style pendant, silver wallet chain looping from the waistband to the pocket, thin silver bracelet on the right wrist, silver rings, small earrings"
+    },
+    "setting": "Urban back alley with a gritty asphalt street, worn red brick wall covered in colorful graffiti on the right, a chain-link fence gate and metal drainpipe at the right edge, blurred older buildings on the left, scattered litter and debris along the curb",
+    "lighting": "Soft overcast natural daylight with a warm orange light leak / lens flare on the left edge, gentle shadows, muted contrast",
+    "composition": "Vertical full-body shot from head to boots, subject centered and slightly right of center, eye-level camera, shallow depth of field with the background softly blurred, alley receding behind her",
+    "style": "Photorealistic street-style fashion photography with an analog film look, grunge / alt e-girl aesthetic, light film grain, possible AI-generated polish",
+    "colors": "Black, light faded denim blue, brick red, muted greys of the asphalt, pale graffiti whites and blues, red text accent on the shirt, warm orange light leak",
+    "mood": "Playful, rebellious, carefree, edgy and confident"
+  },
+  "prompt_json": {
+    "subject": "young woman with fair skin, long messy layered jet-black hair with wispy bangs, dark eye makeup, nude-pink lips, wide playful smile",
+    "clothing": "black fitted cropped t-shirt with red text \"WHO'S A GOOD BOY\", very wide-leg baggy light-wash ripped blue jeans, chunky black platform combat boots, black studded choker, thin silver chain necklace with small pendant, silver wallet chain, silver bracelet and rings",
+    "pose": "walking toward the camera mid-stride, one hand in the front jeans pocket, other arm relaxed at her side, head slightly tilted, smiling",
+    "environment": "gritty urban back alley, red brick wall covered in colorful graffiti, chain-link fence gate and metal drainpipe, worn asphalt street with scattered debris, blurred old buildings in the background",
+    "lighting": "soft overcast daylight, warm orange film light leak on the left edge, muted contrast, gentle shadows",
+    "camera": "50mm lens, eye level, vertical full-body shot, shallow depth of field, sharp focus on the subject, high resolution",
+    "style": "photorealistic street-style fashion photography, analog film look with light grain, grunge alt e-girl aesthetic, natural skin texture",
+    "negative_prompt": "extra fingers, distorted hands, extra limbs, distorted face, misspelled text, garbled lettering, blurry subject, cartoon, anime, oversaturated, plastic skin, clean modern street, studio background, watermark, logo",
+    "aspect_ratio": "2:3"
+  }
+}
