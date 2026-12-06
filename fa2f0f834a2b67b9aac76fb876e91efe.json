@@ -1,0 +1,37 @@
+{
+  "filename": "fa2f0f834a2b67b9aac76fb876e91efe.jpg",
+  "original_filename": "fa2f0f834a2b67b9aac76fb876e91efe.jpg",
+  "suggested_name": "burgundy-leather-jacket-crop-top-low-angle.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "1OLCQUTFVd9SmK5-2lZ3vGBWfMXBbsozB",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-06T10:42:01Z",
+  "image_size": "736x1005",
+  "description": {
+    "subject": "Young woman, around early-to-mid 20s, light tan skin, long straight dark brown hair with lighter sunlit strands falling past the shoulders, defined brows, subtle makeup, glossy peach-pink lips, calm confident expression looking down at the camera",
+    "pose": "Standing, photographed from a very low angle looking up, torso slightly turned, arms relaxed down at her sides, chin lowered, eyes directed at the lens",
+    "clothing": {
+      "top": "Black strapless bandeau crop top under an open cropped burgundy (oxblood) faux-leather zip-up jacket with a pointed collar, long sleeves and silver zipper, midriff exposed",
+      "bottom": "Light heather-grey cotton drawstring sweat shorts, high-cut, with an elastic waistband and white drawstring cords hanging down",
+      "footwear": "Not visible",
+      "accessories": "Layered silver chain necklaces of different lengths, the longest with an ornate silver cross pendant"
+    },
+    "setting": "Outdoor building entrance or porch area: weathered, peeling whitewashed concrete column on the left, a small dark wall-mounted light fixture, pale beige wall and ceiling behind her, a sliver of clear blue sky at the top-left corner",
+    "lighting": "Strong warm direct sunlight from the side (golden-hour feel), bright highlights on the face, abdomen, leather jacket and shorts, deep contrasting shadows on the background and parts of the body",
+    "composition": "Vertical frame cropped from the head to the upper thighs, extreme low-angle (worm's-eye) shot, subject centered and filling most of the frame, column at the left edge, sharp focus throughout",
+    "style": "Photorealistic candid fashion / Instagram influencer photography, smartphone-camera look, high contrast, natural skin texture, possibly AI-polished",
+    "colors": "Burgundy/oxblood leather, black, heather grey, white drawstrings, silver jewelry, warm golden skin tones, beige and off-white walls, a touch of bright blue sky",
+    "mood": "Confident, bold, sultry, sunny and effortless streetwear attitude"
+  },
+  "prompt_json": {
+    "subject": "young woman with light tan skin, long straight dark brown hair with sunlit highlights, glossy peach-pink lips, calm confident expression looking down at the camera",
+    "clothing": "open cropped burgundy faux-leather zip-up jacket with pointed collar, black strapless bandeau crop top, light heather-grey drawstring sweat shorts with white cords, layered silver chain necklaces with an ornate silver cross pendant",
+    "pose": "standing with arms relaxed at her sides, torso slightly turned, chin lowered, eyes on the lens",
+    "environment": "sunny building entrance with a weathered peeling whitewashed concrete column, small dark wall lamp, beige walls and ceiling, sliver of clear blue sky in the corner",
+    "lighting": "strong warm direct golden-hour sunlight from the side, bright highlights on skin and leather, deep contrasting shadows",
+    "camera": "wide-angle smartphone lens, extreme low angle looking up, vertical shot from head to upper thighs, sharp focus, high resolution",
+    "style": "photorealistic candid fashion influencer photo, high contrast, natural skin texture, streetwear aesthetic",
+    "negative_prompt": "extra fingers, distorted hands, extra limbs, distorted face, deformed body, blurry subject, cartoon, anime, oversaturated, plastic skin, studio background, flat lighting, watermark, logo, text",
+    "aspect_ratio": "3:4"
+  }
+}
