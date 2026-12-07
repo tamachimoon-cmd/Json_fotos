@@ -1,0 +1,37 @@
+{
+  "filename": "a6383f6ec04721ddcce2fb426c2a7a8e.jpg",
+  "original_filename": "a6383f6ec04721ddcce2fb426c2a7a8e.jpg",
+  "suggested_name": "blonde-woman-headphones-reading-book-on-train.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "1cxpnMUdcUH5sCQsfvi2WeFZ620Si3iVC",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-07T10:40:46Z",
+  "image_size": "736x980",
+  "description": {
+    "subject": "Young woman, around early-to-mid 20s, fair skin with rosy cheeks, very long wavy blonde hair with darker roots and honey highlights, soft natural makeup, pink lips, eyes closed or looking down with a gentle content smile",
+    "pose": "Seated in a train seat by the window, leaning back with her head tilted slightly toward her raised right hand, which touches her hair near the shoulder; an open book rests on her lap/thigh; body angled toward the window",
+    "clothing": {
+      "top": "Cream short puff-sleeve top with a pink-and-green floral print, square neckline, white lace trim panels and a front cut-out closed by white lace-up ties, tie details on the sleeves, cropped at the waist",
+      "bottom": "Light-wash loose blue denim jeans",
+      "footwear": "Not visible",
+      "accessories": "Large silver/champagne over-ear wireless headphones, thin gold chain necklace with a small round gold coin pendant, thin gold bracelet on the right wrist, dusty-pink quilted backpack on the seat beside her"
+    },
+    "setting": "Inside a moving train: dark navy speckled-fabric seat, large window on the right showing motion-blurred green trees outside, dark window frame with a white seat number plate reading \"26\"",
+    "lighting": "Warm natural daylight coming through the train window, soft highlights on her face, hair and shoulders, gentle shadows, sunny afternoon feel",
+    "composition": "Vertical frame from the top of the head to the knees, subject slightly left of center filling most of the frame, window and blurred landscape on the right, book in the lower right foreground, backpack in the lower left corner",
+    "style": "Photorealistic candid lifestyle / Pinterest aesthetic photography, smartphone-camera look, soft dreamy tones, natural skin texture, possibly AI-polished",
+    "colors": "Golden blonde, cream and soft pink florals, light denim blue, navy seat, dusty pink backpack, silver headphones, gold jewelry, blurred greens outside",
+    "mood": "Calm, cozy, romantic, peaceful travel daydream"
+  },
+  "prompt_json": {
+    "subject": "young woman with fair skin and rosy cheeks, very long wavy honey-blonde hair with darker roots, soft natural makeup, pink lips, eyes softly closed with a gentle content smile",
+    "clothing": "cream puff-sleeve top with pink floral print, white lace trim and front lace-up tie cut-out, light-wash loose blue jeans, large silver over-ear headphones, thin gold coin pendant necklace, thin gold bracelet",
+    "pose": "sitting in a train window seat, leaning back, head tilted, right hand touching her hair, open paperback book resting on her lap",
+    "environment": "interior of a moving train, dark navy speckled fabric seat, window with motion-blurred green trees outside, seat number plate \"26\" on the window frame, dusty pink quilted backpack beside her",
+    "lighting": "warm natural daylight through the train window, soft highlights on face and hair, gentle shadows",
+    "camera": "smartphone photo, slightly high angle, vertical shot from head to knees, subject sharp, background motion blur, high resolution",
+    "style": "photorealistic candid lifestyle Pinterest aesthetic, soft dreamy warm tones, natural skin texture",
+    "negative_prompt": "extra fingers, distorted hands, extra limbs, distorted face, deformed body, blurry subject, cartoon, anime, oversaturated, plastic skin, studio background, harsh flash, watermark, logo, text",
+    "aspect_ratio": "3:4"
+  }
+}
