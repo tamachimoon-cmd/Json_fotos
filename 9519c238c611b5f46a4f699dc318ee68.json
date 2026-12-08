@@ -1,0 +1,37 @@
+{
+  "filename": "9519c238c611b5f46a4f699dc318ee68.jpg",
+  "original_filename": "9519c238c611b5f46a4f699dc318ee68.jpg",
+  "suggested_name": "brunette-woman-white-satin-cami-sunlit-courtyard.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "12UYUbuP6Y8MTfLlD-Pcmy5SZC6OFcqKe",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-08T10:40:20Z",
+  "image_size": "735x978",
+  "description": {
+    "subject": "Young woman, around early 20s, light olive skin with visible freckles, long wavy dark brown hair with lighter sunlit ends, full dark eyebrows, brown eyes looking directly at the camera, soft glowing skin with a dewy highlight on the cheek, glossy natural pink lips, neutral calm expression",
+    "pose": "Standing facing the camera, upper body slightly angled, arms relaxed down at her sides, head tilted very slightly, direct confident gaze",
+    "clothing": {
+      "top": "Cream/off-white satin camisole with thin spaghetti straps, deep V neckline and a cropped asymmetric draped hem that shows the midriff",
+      "bottom": "Beige/taupe high-waisted linen-look trousers with a waistband, belt loops and front pleats",
+      "footwear": "Not visible",
+      "accessories": "None visible"
+    },
+    "setting": "Sunny outdoor courtyard of an old Mediterranean-style building: weathered beige stucco wall with stains, terracotta roof tiles on the right, many potted plants in terracotta pots with green leaves and small red flowers, a dark wrought-iron lantern on the left wall, blue sky and rooftops at the top of the frame",
+    "lighting": "Strong warm natural sunlight from the side/back, golden hour feel, hard shadows from her hair across her chest and shoulders, bright highlights on skin and satin, background partly in sun and partly in shade",
+    "composition": "Vertical portrait framed from the top of the head to the upper thighs, subject centered and filling most of the frame, shallow depth of field with a softly blurred courtyard background, potted plants framing the lower left and right corners",
+    "style": "Photorealistic editorial fashion / Pinterest aesthetic photography, film-like warm color grading, natural skin texture, possibly AI-polished",
+    "colors": "Dark brown hair, warm tan skin, creamy white satin, beige/taupe trousers, sandy stucco wall, terracotta orange, plant greens with red flower accents, small patch of blue sky",
+    "mood": "Warm, sensual yet calm, summery, effortless Mediterranean vacation vibe"
+  },
+  "prompt_json": {
+    "subject": "young woman with light olive freckled skin, long wavy dark brown hair with sunlit ends, full dark eyebrows, brown eyes gazing directly at the camera, dewy glowing skin, glossy natural pink lips, calm neutral expression",
+    "clothing": "cream satin spaghetti-strap camisole with deep V neckline and cropped asymmetric draped hem showing the midriff, beige high-waisted pleated linen trousers",
+    "pose": "standing facing the camera, arms relaxed at her sides, head slightly tilted, confident direct gaze",
+    "environment": "sunny old Mediterranean courtyard, weathered beige stucco wall, terracotta roof tiles, terracotta pots with green plants and small red flowers, wrought-iron wall lantern, glimpse of blue sky and rooftops",
+    "lighting": "strong warm golden-hour sunlight from the side and back, hard shadows of hair across chest and shoulders, bright highlights on skin and satin",
+    "camera": "35-50mm lens, eye-level vertical shot from head to upper thighs, shallow depth of field, softly blurred background, high resolution",
+    "style": "photorealistic editorial fashion photography, Pinterest aesthetic, warm film-like color grading, natural skin texture with freckles",
+    "negative_prompt": "deformed hands, extra fingers, extra limbs, distorted face, asymmetrical eyes, bad anatomy, blurry subject, cartoon, anime, oversaturated, plastic skin, studio background, harsh flash, watermark, logo, text",
+    "aspect_ratio": "3:4"
+  }
+}
