@@ -1,0 +1,37 @@
+{
+  "filename": "1153490ddc6d87f83e667b26000bae14.jpg",
+  "original_filename": "1153490ddc6d87f83e667b26000bae14.jpg",
+  "suggested_name": "selfie-close-morena-colar-borboleta.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "1h6RxnVxK0LkXaYW9hPnnbphu90_NKG-V",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-10T10:38:06Z",
+  "image_size": "576x1024",
+  "description": {
+    "subject": "Young woman, around early 20s, fair skin with rosy blush, long light-brown/dark brown hair with caramel highlights loosely pulled up with face-framing strands, brown eyes, thick defined eyebrows, soft pink-coral lips, small silver hoop earring",
+    "pose": "Extreme close-up selfie-style portrait, head tilted slightly to her left, one hand raised touching her hair at the top right of the frame, soft closed-lip smile, direct gaze at the camera",
+    "clothing": {
+      "top": "Black ribbed sleeveless tank top with a round neckline",
+      "bottom": "Not visible",
+      "footwear": "Not visible",
+      "accessories": "Layered silver necklaces, one with a small white/opal butterfly pendant; small silver hoop earring"
+    },
+    "setting": "Indoor or vehicle-like space with dark background on the left and a warm orange-brown wall or surface on the right; background mostly out of focus and not clearly identifiable",
+    "lighting": "Warm golden sunlight from the side, soft highlights on face and hair, gentle shadow across the lower part of the shirt",
+    "composition": "Vertical close-up cropped at the chest, face large and slightly left of center, hand and hair at top right, shallow depth of field",
+    "style": "Photorealistic selfie-style beauty portrait, smooth skin, polished and possibly AI-generated finish",
+    "colors": "Warm skin tones, caramel brown hair, black top, silver jewelry, orange-brown background",
+    "mood": "Warm, sweet, affectionate and charming"
+  },
+  "prompt_json": {
+    "subject": "young woman with long light-brown hair with caramel highlights loosely pulled up, face-framing strands, brown eyes, defined eyebrows, rosy blush, soft coral-pink lips, gentle closed-lip smile, small silver hoop earring, looking at camera",
+    "clothing": "black ribbed sleeveless tank top, layered silver necklaces with a small white opal butterfly pendant",
+    "pose": "close-up selfie, head tilted slightly, one hand raised touching her hair",
+    "environment": "softly blurred dark background on the left and warm orange-brown surface on the right",
+    "lighting": "warm golden side sunlight, soft highlights on face and hair, gentle shadows",
+    "camera": "smartphone selfie look, 35mm equivalent, close-up vertical framing from head to chest, shallow depth of field, sharp focus on eyes, high resolution",
+    "style": "photorealistic beauty selfie portrait, warm tones, natural skin texture, detailed hair strands",
+    "negative_prompt": "extra fingers, distorted hands, extra limbs, distorted face, blurry, cartoon, anime, oversaturated, plastic skin, heavy makeup, harsh shadows, text, watermark, logo",
+    "aspect_ratio": "9:16"
+  }
+}
