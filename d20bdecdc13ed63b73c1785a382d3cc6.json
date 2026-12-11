@@ -1,0 +1,37 @@
+{
+  "filename": "d20bdecdc13ed63b73c1785a382d3cc6.jpg",
+  "original_filename": "d20bdecdc13ed63b73c1785a382d3cc6.jpg",
+  "suggested_name": "mulher-guitarra-epiphone-preto-e-branco.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "1vdQ5RUijl-nPihDCMeI-6eHDU19p1tpc",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-11T10:40:06Z",
+  "image_size": "530x942",
+  "description": {
+    "subject": "Young woman with dark wavy hair pulled back in a loose ponytail, bold smoky eye makeup and dark lipstick, looking directly at the camera with an intense expression",
+    "pose": "Kneeling on the floor, holding an electric guitar upright in front of her body with her left hand raised near the headstock, other hand resting on the guitar body, head slightly tilted",
+    "clothing": {
+      "top": "Oversized white t-shirt slipping off one shoulder",
+      "bottom": "Not clearly visible",
+      "footwear": "None visible",
+      "accessories": "Dark nail polish; Epiphone Les Paul-style electric guitar with sunburst finish"
+    },
+    "setting": "Plain studio with seamless neutral gray backdrop and bare floor",
+    "lighting": "Soft, directional studio lighting with gentle shadows and strong contrast on skin and guitar",
+    "composition": "Vertical full-body shot, subject centered, guitar neck running vertically through the frame as a leading line, camera at eye level",
+    "style": "Black-and-white studio fashion/music portrait, photorealistic, moody editorial look",
+    "colors": "Monochrome: black, white and gray tones",
+    "mood": "Edgy, intense, confident, rock-inspired"
+  },
+  "prompt_json": {
+    "subject": "young woman with dark wavy hair in a loose ponytail, smoky eye makeup, dark lipstick, intense direct gaze at camera",
+    "clothing": "oversized white t-shirt falling off one shoulder, dark nail polish",
+    "pose": "kneeling on the floor holding a sunburst electric guitar upright in front of her, one hand raised near the headstock, head slightly tilted",
+    "environment": "minimal studio, seamless neutral gray backdrop, bare floor",
+    "lighting": "soft directional studio light, high contrast, gentle shadows",
+    "camera": "85mm lens, eye level, vertical full-body shot, sharp focus on face and guitar, high resolution",
+    "style": "black and white editorial rock portrait, photorealistic, fine grain, detailed skin and hair texture",
+    "negative_prompt": "extra fingers, distorted hands, extra limbs, distorted face, blurry, cartoon, anime, color, oversaturated, text, watermark, logo",
+    "aspect_ratio": "9:16"
+  }
+}
