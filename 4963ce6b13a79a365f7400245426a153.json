@@ -1,0 +1,37 @@
+{
+  "filename": "4963ce6b13a79a365f7400245426a153.jpg",
+  "original_filename": "4963ce6b13a79a365f7400245426a153.jpg",
+  "suggested_name": "mulher-sentada-fusca-rosa-pirulito.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "1Vhv4kp4mgRkRbJ609qn_oSnhQhwhtt_W",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-12T10:47:03Z",
+  "image_size": "736x920",
+  "description": {
+    "subject": "Young woman with long straight light-brown hair with reddish-pink tinted ends, tanned skin, defined eyebrows, light makeup, many black-ink tattoos on her forearm and hand (including a small skull motif), rings and dark nail polish, thin necklace",
+    "pose": "Sitting on the sidewalk curb with knees drawn up, one arm resting on her knee, the other hand bringing a pink lollipop to her lips, head turned toward the camera with a relaxed, confident gaze, leaning back against the car",
+    "clothing": {
+      "top": "Fitted white cropped t-shirt",
+      "bottom": "Light-blue distressed denim shorts with frayed hems and a black belt",
+      "footwear": "Chunky white and silver-gray sneakers with white laces",
+      "accessories": "Rings, thin necklace, dark nail polish, pink lollipop"
+    },
+    "setting": "Urban street with a pink and yellow vintage Volkswagen Beetle parked at the curb behind her (a Facebook logo sticker on the door), another dark car on the left, leafy green trees overhead and a white apartment building in the background",
+    "lighting": "Bright natural daylight filtered through tree leaves, dappled sunlight and shadows on the pavement, warm skin tones",
+    "composition": "Vertical portrait, full-body seated shot from slightly above eye level, subject centered-right in the lower two thirds, car and foliage framing her, shallow-to-moderate depth of field",
+    "style": "Photorealistic urban fashion/street lifestyle photography, vibrant and slightly retro",
+    "colors": "Pink, pastel yellow, white, light blue denim, green foliage, warm tan skin tones, gray pavement",
+    "mood": "Playful, confident, casual and summery"
+  },
+  "prompt_json": {
+    "subject": "young woman with long straight light-brown hair with pink-tinted ends, tanned skin, light makeup, black tattoos on forearm and hand, rings, dark nail polish, thin necklace, looking at camera with a confident gaze",
+    "clothing": "fitted white cropped t-shirt, light-blue distressed denim shorts with black belt, chunky white and gray sneakers",
+    "pose": "sitting on a street curb with knees up, leaning against a parked car, holding a pink lollipop to her lips, head turned toward the camera",
+    "environment": "city street with a pink and yellow vintage Volkswagen Beetle, leafy trees overhead, white apartment building in the background, gray pavement with fallen leaves",
+    "lighting": "bright natural daylight with dappled sunlight through leaves, warm tones",
+    "camera": "85mm lens, slightly above eye level, vertical full-body shot, sharp focus on subject, soft background, high resolution",
+    "style": "photorealistic urban street fashion portrait, vibrant retro summer look, natural skin texture, detailed tattoos",
+    "negative_prompt": "extra fingers, distorted hands, extra limbs, distorted face, blurry, cartoon, anime, oversaturated, plastic skin, heavy makeup, text, watermark, logo, cluttered crowd",
+    "aspect_ratio": "4:5"
+  }
+}
