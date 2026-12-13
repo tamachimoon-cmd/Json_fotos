@@ -1,0 +1,37 @@
+{
+  "filename": "3ae08ec5d7bc8ac0bf27871df98c85ee.jpg",
+  "original_filename": "3ae08ec5d7bc8ac0bf27871df98c85ee.jpg",
+  "suggested_name": "agachada-streetwear-amarelo-grafite-ruina.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "18UZnamLZXyim5IZHw_2tkQy6v8bBjM5k",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-13T10:40:32Z",
+  "image_size": "736x1307",
+  "description": {
+    "subject": "Young East Asian woman, around her 20s, fair skin, light brown/honey blonde hair in two high space buns with loose face-framing strands and bangs, dark brown eyes, soft natural makeup, light pink lips, gentle closed-lip smile, direct gaze into the camera",
+    "pose": "Low squat facing the camera, knees apart, forearms resting on her thighs with hands hanging down in front, head slightly tilted",
+    "clothing": {
+      "top": "Oversized cropped yellow, blue and white graffiti-print t-shirt with the word 'Kunika' in bold lettering across the chest, short sleeves, underboob cut visible",
+      "bottom": "Baggy grey paint-splattered cargo/jogger pants with a yellow drawstring at the waist and yellow straps hanging at the sides, elastic cuffs",
+      "footwear": "Cream, white and yellow chunky sneakers with yellow socks",
+      "accessories": "Layered silver necklaces with a pendant, several silver bracelets, a silver wristwatch, multiple rings, hoop earrings"
+    },
+    "setting": "Abandoned ruined building with crumbling brick walls covered in colorful graffiti (yellow, teal, blue, pink) with the large word 'Kunika', open roofless top showing blue sky with white clouds, window openings on the left, debris and dirt on the ground. A Facebook logo with the watermark 'Nomahtan Kung' appears at the top",
+    "lighting": "Bright natural midday sunlight, high contrast, strong blue sky, defined shadows on the ground",
+    "composition": "Vertical low-angle shot looking up at the subject, centered, full body in a squat, wide-angle perspective, graffiti wall as backdrop, converging walls framing the sky",
+    "style": "Photorealistic urban streetwear / hip-hop fashion editorial, highly polished and saturated finish, likely AI-generated",
+    "colors": "Mustard yellow, sky blue, teal, grey, cream white, touches of pink and black, warm skin tones",
+    "mood": "Confident, cool, urban, energetic and playful"
+  },
+  "prompt_json": {
+    "subject": "young East Asian woman with light honey-blonde hair in two high space buns with loose strands and bangs, fair skin, dark brown eyes, soft natural makeup, light pink lips, gentle closed-lip smile, looking at camera",
+    "clothing": "oversized cropped yellow, blue and white graffiti-print t-shirt with 'Kunika' lettering, baggy grey paint-splattered cargo pants with yellow drawstring and straps, chunky cream and yellow sneakers, yellow socks, layered silver necklaces, bracelets, rings, wristwatch, hoop earrings",
+    "pose": "low squat facing camera, knees apart, forearms resting on thighs, hands hanging, head slightly tilted",
+    "environment": "abandoned ruined building with crumbling brick walls covered in colorful graffiti with the word 'Kunika' in yellow, open roof with blue sky and white clouds, window openings, debris and dirt ground",
+    "lighting": "bright natural midday sunlight, high contrast, defined shadows",
+    "camera": "wide-angle 24mm lens, low angle looking up, vertical full-body shot, sharp focus, high resolution",
+    "style": "photorealistic urban streetwear hip-hop fashion editorial, vivid saturated colors, detailed fabric and graffiti texture",
+    "negative_prompt": "extra fingers, distorted hands, extra limbs, distorted face, blurry, cartoon, anime, plastic skin, heavy makeup, dull colors, text watermark, logo, social media overlay",
+    "aspect_ratio": "9:16"
+  }
+}
