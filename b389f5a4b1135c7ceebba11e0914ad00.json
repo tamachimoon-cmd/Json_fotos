@@ -1,0 +1,36 @@
+{
+  "filename": "b389f5a4b1135c7ceebba11e0914ad00.jpg",
+  "original_filename": "b389f5a4b1135c7ceebba11e0914ad00.jpg",
+  "suggested_name": "woman-bandana-olive-cargo-pants-street.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "1ZBLoCsl0vafyKLcNKcYdjePrE9yCp0KA",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-14T10:46:46Z",
+  "image_size": "576x1024 (approx., 84.7 KB JPEG)",
+  "description": {
+    "subject": "Young woman, slim build, light skin, wearing a white patterned bandana on her head, face turned in profile looking up and to the left with lips slightly parted, thin hair strands visible beside the face",
+    "pose": "Walking forward on a street, torso facing camera, head turned to the left looking upward, arms relaxed at her sides, low-angle view",
+    "clothing": {
+      "top": "White cropped bandeau/tank top with thin straps",
+      "bottom": "Loose olive-green parachute cargo pants with drawstring waist and cargo pockets",
+      "footwear": "White high-top sneakers with white socks",
+      "accessories": "White patterned bandana, layered thin necklaces with small pendant, white wristband/bracelet on left wrist"
+    },
+    "setting": "City street among tall modern buildings, glass skyscraper on the right, dark building on the left, a white car parked at lower left, street lamp on the right, stormy gray sky",
+    "lighting": "Dramatic natural daylight with overcast, moody sky; warm highlights on skin and clothes against a dark background",
+    "composition": "Vertical full-body low-angle shot, subject centered, buildings converging on both sides, blurred background and shallow depth of field",
+    "style": "Realistic urban streetwear fashion photography, cinematic look with contrasted tones",
+    "colors": "Olive green, white, warm skin tones, slate gray sky, dark brown and teal glass tones",
+    "mood": "Confident, edgy, cinematic, urban"
+  },
+  "prompt_json": {
+    "subject": "young woman with a white patterned bandana, white cropped bandeau top, olive-green parachute cargo pants, white high-top sneakers with white socks, layered thin necklaces and white wristband",
+    "pose": "walking toward camera on a city street, head turned left and looking upward, arms relaxed, low-angle shot",
+    "environment": "city street with tall skyscrapers, glass building on the right, parked white car at left, stormy gray sky",
+    "lighting": "dramatic overcast daylight, moody contrast, warm highlights on subject",
+    "composition": "vertical full-body low-angle shot, subject centered, shallow depth of field with blurred background",
+    "style": "photorealistic urban streetwear fashion photography, cinematic tones, high detail",
+    "negative_prompt": "blurry subject, distorted hands, extra limbs, deformed anatomy, text, watermark, low quality, oversaturated",
+    "aspect_ratio": "9:16"
+  }
+}
