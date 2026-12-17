@@ -1,0 +1,36 @@
+{
+  "filename": "3a3143d879fea119760db65cf5c2acd0.jpg",
+  "original_filename": "3a3143d879fea119760db65cf5c2acd0.jpg",
+  "suggested_name": "woman-blue-bandana-black-graffiti-halter-top-studio.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "10nSrugTPrya-zD5UboHuCbvEMnBsW0Ub",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-17T10:40:17Z",
+  "image_size": "736x1308 (85.8 KB JPEG)",
+  "description": {
+    "subject": "Young East Asian woman, slim build, light skin, black shoulder-length hair with blunt bangs, wearing a blue and white tie-dye bandana on her head, large silver hoop earrings, looking directly at the camera with a sultry expression, index finger touching her lower lip",
+    "pose": "Standing, body slightly angled, right hand raised to her mouth with finger on lower lip, left hand resting on her hip, shoulders relaxed, head slightly tilted",
+    "clothing": {
+      "top": "Black halter crop top with an asymmetrical pointed hem, black lace panels on the sides, white graffiti-style lettering print on the chest",
+      "bottom": "Dark washed black denim jeans, low-rise, with black lace underwear waistband visible above",
+      "footwear": "Not visible",
+      "accessories": "Blue and white tie-dye bandana, large silver hoop earrings, thin silver necklace, multiple chunky silver rings on both hands, silver chain bracelets on both wrists"
+    },
+    "setting": "Plain studio backdrop in periwinkle blue/lavender with a soft gradient",
+    "lighting": "Soft, even studio lighting from the front, gentle shadows, slight vignette toward the edges of the backdrop",
+    "composition": "Vertical three-quarter shot from head to upper thighs, subject centered, eye-level camera, clean uncluttered background",
+    "style": "Realistic Y2K/streetwear fashion editorial photography, K-pop-inspired styling",
+    "colors": "Black, white, periwinkle blue, lavender, silver, light skin tones",
+    "mood": "Confident, edgy, playful, cool"
+  },
+  "prompt_json": {
+    "subject": "young East Asian woman with black shoulder-length hair and blunt bangs, blue and white tie-dye bandana, large silver hoop earrings, black halter crop top with lace side panels and white graffiti lettering print, low-rise black denim jeans with lace waistband visible, chunky silver rings and chain bracelets",
+    "pose": "standing, index finger touching lower lip, other hand on hip, head slightly tilted, direct gaze at camera",
+    "environment": "plain periwinkle blue studio backdrop with soft gradient",
+    "lighting": "soft even frontal studio lighting, gentle shadows, subtle vignette",
+    "composition": "vertical three-quarter shot from head to upper thighs, centered subject, eye-level",
+    "style": "photorealistic Y2K streetwear fashion editorial, K-pop styling, high detail, sharp focus",
+    "negative_prompt": "blurry subject, distorted hands, extra fingers, extra limbs, deformed anatomy, text artifacts, watermark, low quality, oversaturated",
+    "aspect_ratio": "9:16"
+  }
+}
