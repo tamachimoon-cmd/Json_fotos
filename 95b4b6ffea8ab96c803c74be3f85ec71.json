@@ -1,0 +1,36 @@
+{
+  "filename": "95b4b6ffea8ab96c803c74be3f85ec71.jpg",
+  "original_filename": "95b4b6ffea8ab96c803c74be3f85ec71.jpg",
+  "suggested_name": "woman-pink-knit-sweater-checkered-socks-studio.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "1VRK2O9_xbbZpHiQ0KQwKn3C9KxZlKEv-",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-18T10:38:28Z",
+  "image_size": "736x920 (31.9 KB JPEG)",
+  "description": {
+    "subject": "Young light-skinned woman, slim build, long wavy chestnut brown hair with curtain bangs and a center part, natural subtle makeup, lips slightly parted, looking off-camera to the left with a soft, relaxed expression",
+    "pose": "Full-body standing side profile facing right, torso leaning slightly forward with arms bent and tucked behind her back (hands hidden behind the sweater), head turned back over her right shoulder looking to the left, standing straight with legs together",
+    "clothing": {
+      "top": "Oversized chunky knit crewneck sweater in soft pastel baby pink with ribbed collar and ribbed hem, loose long sleeves",
+      "bottom": "Bare legs; no pants or skirt visible beneath the oversized sweater hem",
+      "footwear": "Mid-calf crew grip socks in a pastel pink and cream checkerboard pattern with ribbed cuffs and small white non-slip grip dots along the sole edges",
+      "accessories": "None visible"
+    },
+    "setting": "Minimalist seamless studio backdrop in warm off-white / light cream",
+    "lighting": "Soft, diffused studio lighting from the front-right, casting gentle shadows beneath the feet and softly highlighting the knit texture of the sweater",
+    "composition": "Vertical full-body studio shot, subject positioned slightly right of center in side profile facing right, generous clean negative space around the figure, eye-level camera angle",
+    "style": "Minimalist commercial fashion and loungewear studio lookbook photography, clean editorial aesthetic, sharp detail, photorealistic",
+    "colors": "Pastel pink, soft cream, off-white, chestnut brown, natural warm skin tones",
+    "mood": "Cozy, soft, relaxed, playful, minimalist"
+  },
+  "prompt_json": {
+    "subject": "young light-skinned woman with long wavy chestnut brown hair and curtain bangs, wearing an oversized chunky knit pastel baby pink crewneck sweater with ribbed hem, bare legs, and mid-calf pastel pink and cream checkerboard grip socks with white sole dots",
+    "pose": "full-body standing in side profile facing right, leaning slightly forward with arms tucked behind her back, head turned over her right shoulder looking to the left, soft relaxed expression with lips slightly parted",
+    "environment": "minimalist seamless warm off-white studio backdrop",
+    "lighting": "soft diffused studio lighting, gentle shadows under the feet, soft highlights on knit fabric texture",
+    "composition": "vertical full-body shot, subject slightly right of center, clean negative space, eye-level camera",
+    "style": "photorealistic minimalist commercial fashion lookbook photography, cozy loungewear editorial, crisp knit texture, natural skin tones, high detail",
+    "negative_prompt": "blurry subject, distorted proportions, extra limbs, deformed feet, pants, shoes, cluttered background, harsh shadows, text, watermark, low quality, oversaturated",
+    "aspect_ratio": "4:5"
+  }
+}
