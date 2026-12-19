@@ -1,0 +1,37 @@
+{
+  "filename": "e970fd7ef55e58bd8f3c6471dd8f1fe6.jpg",
+  "original_filename": "e970fd7ef55e58bd8f3c6471dd8f1fe6.jpg",
+  "suggested_name": "woman-blonde-braid-02-crop-top-denim-shorts.jpg",
+  "renamed_in_drive": false,
+  "drive_file_id": "1OhE6VqGRw-zlIlIPRsxK77cAcVA44lk8",
+  "source": "Google Drive / Pinterest folder",
+  "extracted_at": "2026-12-19T10:38:05Z",
+  "image_size": "736x1308",
+  "description": {
+    "subject": "Young East Asian woman, early 20s, slim toned build, fair warm-toned skin, dark-rooted ash-blonde hair styled with loose face-framing strands and a long thick textured braid cascading over her left shoulder secured with small light hair bands, subtle glam makeup with winged eyeliner, defined brows, light brown eyes, rosy pink slightly parted lips; intricate black fine-line geometric and ornamental sleeve tattoo covering her outer left arm from upper shoulder to forearm",
+    "pose": "Standing facing the camera in a medium shot from head to mid-thigh, head tilted slightly to her right with a direct gaze at the lens, right arm relaxed down at her side, left hand hooked with thumb tucked into the left pocket of her denim shorts, hips subtly angled",
+    "clothing": {
+      "top": "Black cropped scoop-neck athletic tank top with large distressed white varsity-style numbers \"02\" across the chest and dark grey-and-black patterned lace-like side panels",
+      "bottom": "Low-rise dark-wash distressed denim micro-shorts with frayed hems, front metal button, contrast stitching, and red-and-white embroidered distressed accents on the front pockets",
+      "footwear": "Not visible",
+      "accessories": "Silver cross pendant on a thin silver chain necklace, dangling silver cross earring in her left ear, light manicured nails"
+    },
+    "setting": "Outdoors in front of a dark urban storefront facade with a matte black wall; partially visible illuminated white 3D wall lettering reading \"...ALTY STORE\" on the upper left above a glass shop window showing green potted plants and warm interior lights; a narrow strip of rust-orange wall visible on the far right edge",
+    "lighting": "Soft, even natural daylight with gentle highlights on her shoulders, collarbones, and face, creating smooth skin tones against the darker storefront background",
+    "composition": "Vertical 9:16 portrait framed from the top of the head to mid-thigh, subject centered and filling most of the frame, dark storefront and plant-filled window softly blurred in the background",
+    "style": "Photorealistic edgy urban street-fashion / Y2K-inspired lifestyle portrait photography, sharp focus on subject, smooth polished skin texture, Pinterest aesthetic",
+    "colors": "Matte black, distressed white lettering, dark indigo denim with red-and-white pocket accents, ash-blonde and caramel hair, warm skin tones, silver jewelry, dark green foliage and warm interior lights in the background, touch of rust orange on the right",
+    "mood": "Confident, edgy, stylish, urban streetwear vibe"
+  },
+  "prompt_json": {
+    "subject": "young East Asian woman in her early 20s, slim toned build, fair warm skin, dark-rooted ash-blonde hair with loose face-framing strands and a long thick textured braid over her left shoulder, winged eyeliner, light brown eyes, rosy lips, intricate black fine-line ornamental sleeve tattoo down her left arm",
+    "clothing": "black cropped scoop-neck athletic tank top with large distressed white \"02\" print on the chest and dark grey patterned side panels, low-rise dark-wash frayed denim micro-shorts with red-and-white embroidered pocket details, silver cross pendant necklace, silver cross drop earring",
+    "pose": "standing facing the camera, head slightly tilted, direct confident gaze, right arm relaxed at her side, left thumb hooked into the front pocket of her denim shorts",
+    "environment": "outdoors in front of a matte black urban storefront with partial illuminated white signage reading \"...ALTY STORE\", glass shop window with green indoor plants and warm lights in the background",
+    "lighting": "soft natural daylight, even illumination with gentle highlights on shoulders and face, darker moody background",
+    "camera": "vertical portrait shot from head to mid-thigh, eye-level angle, shallow depth of field, sharp focus on subject, high detail",
+    "style": "photorealistic edgy urban street-fashion lifestyle photography, Y2K Pinterest aesthetic, natural yet polished skin texture",
+    "negative_prompt": "extra fingers, distorted hands, extra limbs, distorted face, deformed body, blurry subject, cartoon, anime, oversaturated, plastic skin, studio background, harsh flash, watermark, logo",
+    "aspect_ratio": "9:16"
+  }
+}
